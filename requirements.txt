@@ -1,0 +1,7 @@
+google-genai
+sentence-transformers
+faiss-cpu
+gradio
+rouge
+numpy
+requests
